@@ -509,13 +509,17 @@ section {
 
 .featured .app-shots img {
   width: auto;
-  height: 20rem;
+  height: 26rem;
   max-width: none;
-  aspect-ratio: auto;
-  object-fit: contain;
+  aspect-ratio: 1206 / 2622;
+  object-fit: cover;
+  object-position: top center;
   flex: 0 0 auto;
   scroll-snap-align: start;
-  border-radius: 0.7rem;
+  border-radius: 1.15rem;
+  background: white;
+  border: 1px solid rgba(29, 25, 22, 0.08);
+  box-shadow: 0 10px 24px rgba(29, 25, 22, 0.1);
 }
 
 .app-heading {
@@ -826,7 +830,7 @@ section {
   }
 
   .featured .app-shots img {
-    height: 22rem;
+    height: 30rem;
   }
 
   .featured-app .featured-copy {
@@ -865,22 +869,12 @@ section {
   }
 
   .featured-app {
-    grid-template-columns: 1.15fr 0.85fr;
-  }
-
-  .featured .app-shots {
-    position: relative;
-    min-height: 24rem;
-  }
-
-  .featured .app-shots-track {
-    position: absolute;
-    inset: 0;
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: center;
   }
 
   .featured .app-shots img {
-    height: 100%;
-    width: auto;
+    height: 34rem;
   }
 }
 
