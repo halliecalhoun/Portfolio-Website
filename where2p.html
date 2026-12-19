@@ -77,7 +77,6 @@
         <a href="index.html#contact">Contact</a>
       </nav>
       <div class="header-actions">
-        <!-- TODO: Resume file is not in this repository. Add it at assets/Hallie_Calhoun_Resume.pdf. -->
         <a class="btn btn-primary btn-small" href="assets/Hallie_Calhoun_Resume.pdf">Resume</a>
         <label class="nav-button" for="nav-toggle">
           <span class="nav-button-bars" aria-hidden="true"></span>
@@ -107,32 +106,32 @@
           </div>
           <div class="device-stage" data-device-stage>
             <div class="device-scroll" role="group" aria-label="Where2P screenshots. Choose one, or use the arrow keys.">
-              <button type="button" class="device is-selected" aria-pressed="true" data-caption="Search, a map, and a distance-sorted list on one screen.">
+              <button type="button" class="device is-selected" aria-pressed="true" data-caption="San Diego results. The map is around Banker's Hill and Golden Hill, and the list starts with San Diego airport terminal 2, 15 feet away, with all-gender and changing-table details.">
                 <span class="device-shell">
                   <span class="device-screen">
-                    <img src="img/projects/where2p/screen-1.jpg" width="840" height="1826" alt="Where2P searching Pike Place Market in Seattle, with restroom pins on the map and a list of nearby places.">
+                    <img src="img/projects/where2p/screen-1.jpg" width="840" height="1826" alt="Where2P showing San Diego. The map is around Banker's Hill and Golden Hill, and the list starts with San Diego airport terminal 2, 15 feet away.">
                   </span>
                 </span>
-                <span class="device-name">Search</span>
+                <span class="device-name">San Diego</span>
               </button>
-              <button type="button" class="device" aria-pressed="false" data-caption="Urara, 91 feet away, marked all-gender, with links to see reviews or add one.">
+              <button type="button" class="device" aria-pressed="false" data-caption="Seattle results. Urara on Stewart Street is 91 feet away and marked all-gender. The map shows Belltown and Westlake.">
                 <span class="device-shell">
                   <span class="device-screen">
-                    <img src="img/projects/where2p/screen-2.jpg" width="840" height="1826" alt="Where2P near Pike Place Market. Urara on Stewart Street is 91 feet away and marked all-gender.">
+                    <img src="img/projects/where2p/screen-2.jpg" width="840" height="1826" alt="Where2P in Seattle. Urara on Stewart Street is 91 feet away and marked all-gender. The map shows Belltown and Westlake.">
                   </span>
                 </span>
-                <span class="device-name">Details</span>
+                <span class="device-name">Seattle</span>
               </button>
-              <button type="button" class="device" aria-pressed="false" data-caption="Juniors on Broadway and O'Lunney's Times Square Pub, a few hundred feet apart in Midtown Manhattan.">
+              <button type="button" class="device" aria-pressed="false" data-caption="New York results. Juniors on Broadway is 333 feet away, and O'Lunney's Times Square Pub is listed below it. The map is Midtown Manhattan.">
                 <span class="device-shell">
                   <span class="device-screen">
-                    <img src="img/projects/where2p/screen-3.jpg" width="840" height="1826" alt="Where2P list showing Juniors on Broadway and O'Lunney's Times Square Pub, with the map centered on Midtown Manhattan.">
+                    <img src="img/projects/where2p/screen-3.jpg" width="840" height="1826" alt="Where2P in New York. Juniors on Broadway is 333 feet away, and O'Lunney's Times Square Pub is listed below it. The map is Midtown Manhattan.">
                   </span>
                 </span>
-                <span class="device-name">Another city</span>
+                <span class="device-name">New York</span>
               </button>
             </div>
-            <p class="device-caption" aria-live="polite">Search, a map, and a distance-sorted list on one screen.</p>
+            <p class="device-caption" aria-live="polite">San Diego results. The map is around Banker's Hill and Golden Hill, and the list starts with San Diego airport terminal 2, 15 feet away, with all-gender and changing-table details.</p>
           </div>
         </div>
       </div>
@@ -146,7 +145,7 @@
           <a href="#architecture">Architecture</a>
           <a href="#process">Process</a>
           <a href="#launch">Launch</a>
-          <a href="#roadmap">Roadmap</a>
+          <a href="#roadmap">Coming next</a>
         </nav>
         <div class="study-prose">
           <article class="study-block" id="problem">
@@ -163,25 +162,25 @@
 
           <article class="study-block" id="architecture">
             <h2>Technical architecture</h2>
-            <p>Listings in the current product come from Refuge Restrooms. The map is Leaflet on OpenStreetMap. That credit is printed on the App Store screenshots in this repository. It matches how this site described the web version: the Refuge Restrooms API for listings, Leaflet and OpenStreetMap for the map, Photon to turn a search into coordinates, and Firebase for reviews.</p>
-            <p>The first web version worked differently. It requested restrooms from the Yelp and Google Places APIs, plotted them on Google Maps, and used the Geocoding API so a street address could move the search. Yelp results were blue markers, Google results were red, and the person's location was purple. A review was a name and a note, stored in Firebase and tied to that listing. An OpenWeatherMap widget showed the local weather.</p>
-            <!-- TODO(Hallie): The exact iOS tech stack is not in this repository, the App Store listing, or the Product Hunt post. Add the language, UI framework, and how the app is packaged when you want that on the page. Do not guess. -->
-            <p>The App Store build is an iPhone app that requires iOS 15 or later. The language, the UI framework, and how this interface is packaged for iOS are not documented on the listing or in this repository.</p>
+            <p>App Store version 1.0 shipped on December 7, 2026. The iOS app is a Capacitor 8 shell around a plain HTML, CSS, and JavaScript web app, with no framework. The site is copied into the app. It does not load the GitHub Pages URL.</p>
+            <p>Maps are Leaflet on OpenStreetMap. Listings come from the Refuge Restrooms API. A city or address search uses Nominatim, and Photon if Nominatim does not answer. Opening hours come from an OpenStreetMap Overpass query. Reviews, reports, door codes, and helpful votes use Firebase Realtime Database. The iOS build also uses Firebase Analytics, and the Capacitor geolocation, browser, and network plugins.</p>
+            <p>The first web version worked differently. It was a bootcamp project, and it requested restrooms from the Yelp and Google Places APIs, plotted them on Google Maps, and used the Geocoding API so a street address could move the search. Yelp results were blue markers, Google results were red, and the person's location was purple. A review was a name and a note, stored in Firebase. An OpenWeatherMap widget showed the local weather.</p>
+            <p class="link-row"><a href="https://github.com/halliecalhoun/where2p-app" target="_blank" rel="noopener noreferrer">where2p-app on GitHub</a></p>
           </article>
 
           <article class="study-block" id="process">
             <h2>Development process</h2>
             <ol>
-              <li>The first web version was a team project with Jake Dudum, Darryl Tolentino, and Adrienne Liu. It used Yelp, Google Places, Google Maps, and Firebase, as described on the Product Hunt post.</li>
+              <li>The idea was mine. The first web version was built in my coding bootcamp with Jake Dudum, Darryl Tolentino, and Adrienne Liu. I did not build that version alone. It used Yelp, Google Places, Google Maps, and Firebase, as described on the Product Hunt post.</li>
               <li>I listed it on Product Hunt in 2021, under the same tagline. The post described a list of nearby open restrooms and ratings from anywhere in the US, and pointed at the web app.</li>
-              <li>A later version of the web app, documented on this site, moved listings to the Refuge Restrooms API and the map to Leaflet and OpenStreetMap. That description also names Photon for search coordinates and Firebase for reviews.</li>
-              <li>I released Where2P on the App Store on December 7, 2026. The screenshots on the listing show that map and list.</li>
+              <li>I later rebuilt the product as a plain HTML, CSS, and JavaScript app: Refuge Restrooms for listings, Leaflet and OpenStreetMap for the map, and Firebase for reviews.</li>
+              <li>I shipped that rebuild as Where2P 1.0 on the App Store on December 7, 2026. The iOS app is the Capacitor shell around that web app.</li>
             </ol>
           </article>
 
           <article class="study-block" id="launch">
             <h2>App Store launch</h2>
-            <p>Where2P went on the App Store on December 7, 2026. I am the developer and the seller on the listing. The app is free, in Utilities, in English, and 3.6 MB. It requires iOS 15 or later and is designed for iPhone.</p>
+            <p>Where2P 1.0 went on the App Store on December 7, 2026. I am the developer and the seller on the listing. The app is free, in Utilities, in English, and 3.6 MB. It requires iOS 15 or later and is designed for iPhone.</p>
             <p>The listing is plain about location. It is used only to find nearby restrooms, and it is never sold or used to track you.</p>
             <dl class="fact-grid">
               <div>
@@ -222,12 +221,13 @@
           </article>
 
           <article class="study-block" id="roadmap">
-            <h2>Roadmap</h2>
-            <!-- TODO(Hallie): No roadmap is documented in this repository, the App Store listing, or the Product Hunt post. Replace this paragraph with what you actually plan to ship. -->
-            <p>What ships next is not on the App Store listing or the Product Hunt post. This section stays general until that plan is written down.</p>
+            <h2>Coming next</h2>
+            <p>These are not on the App Store yet.</p>
+            <p><strong>Version 1.2</strong> is in TestFlight. It adds filters, Open now, door codes, Get directions, and helpful votes.</p>
+            <p><strong>Version 1.3</strong> is in development. It adds Google Places hours with an OpenStreetMap fallback, door-code history, a Driver-friendly filter for rideshare and delivery drivers plus an Easy parking tag, a way to add a missing restroom, “Closed or gone?” reports, cleanliness ratings from 1 to 5, and saved spots.</p>
           </article>
 
-          <p class="sources">Sources for this page: the App Store listing, the screenshots in this repository, the Product Hunt post, and earlier copy on this site.</p>
+          <p class="sources">Sources for this page: the <a href="https://github.com/halliecalhoun/where2p-app">where2p-app repository</a>, the App Store listing, the screenshots in this repository, and the Product Hunt post.</p>
         </div>
       </div>
     </section>
