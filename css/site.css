@@ -492,6 +492,80 @@ section {
   aspect-ratio: 16 / 10;
 }
 
+.app-shots {
+  background: #e4f1ef;
+  min-width: 0;
+}
+
+.app-shots-track {
+  display: flex;
+  gap: 0.75rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: 1rem;
+  padding: 1rem;
+  min-width: 0;
+}
+
+.featured .app-shots img {
+  width: auto;
+  height: 26rem;
+  max-width: none;
+  aspect-ratio: 1206 / 2622;
+  object-fit: cover;
+  object-position: top center;
+  flex: 0 0 auto;
+  scroll-snap-align: start;
+  border-radius: 1.15rem;
+  background: white;
+  border: 1px solid rgba(29, 25, 22, 0.08);
+  box-shadow: 0 10px 24px rgba(29, 25, 22, 0.1);
+}
+
+.app-heading {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.featured .app-icon {
+  width: 4.25rem;
+  height: 4.25rem;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 1.05rem;
+  flex: 0 0 auto;
+  box-shadow: 0 10px 22px rgba(12, 95, 91, 0.16);
+}
+
+.tagline {
+  margin: 0.7rem 0 0;
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 560;
+  color: var(--teal-deep);
+}
+
+.featured .app-store-badge {
+  display: inline-block;
+  margin: 1rem 0.35rem 0.15rem;
+  line-height: 0;
+  text-decoration: none;
+}
+
+.featured .app-store-badge img {
+  width: auto;
+  height: 54px;
+  aspect-ratio: auto;
+  object-fit: contain;
+}
+
+.credit {
+  margin: 0.7rem 0 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
 .featured-copy {
   padding: 1.2rem 1.15rem 1.3rem;
 }
@@ -748,10 +822,25 @@ section {
 
   .featured {
     grid-template-columns: 1.15fr 0.85fr;
+    align-items: stretch;
   }
 
-  .featured {
-    align-items: center;
+  .featured-app {
+    grid-template-columns: 1fr;
+  }
+
+  .featured .app-shots img {
+    height: 30rem;
+  }
+
+  .featured-app .featured-copy {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .featured-app .links {
+    margin-top: 0;
   }
 
   .featured img {
@@ -777,6 +866,15 @@ section {
 @media (min-width: 1040px) {
   .project-grid {
     grid-template-columns: 1fr 1fr 1fr;
+  }
+
+  .featured-app {
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: center;
+  }
+
+  .featured .app-shots img {
+    height: 34rem;
   }
 }
 
