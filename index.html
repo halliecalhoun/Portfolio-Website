@@ -24,7 +24,16 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,560;1,9..144,500&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
-  <link href="css/site.css" rel="stylesheet">
+  <style>
+    /* Holds layout if css/site.css is slow or a cached older file is still in use. */
+    img, svg, video { max-width: 100%; height: auto; }
+    .device { max-width: min(100%, 290px); }
+    .device-shell { max-width: min(100%, 270px); }
+    .device-screen { overflow: hidden; }
+    .device-screen img { max-width: 100%; height: auto; }
+    .link-row { display: flex; flex-wrap: wrap; gap: 0.45rem 1rem; }
+  </style>
+  <link href="css/site.css?v=20261219" rel="stylesheet">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -143,7 +152,7 @@
             <button type="button" class="device is-selected" aria-pressed="true" data-caption="San Diego results. The map is around Banker's Hill and Golden Hill, and the list starts with San Diego airport terminal 2, 15 feet away, with all-gender and changing-table details. The search field still reads Pike Place Market, Seattle.">
               <span class="device-shell">
                 <span class="device-screen">
-                  <img src="img/projects/where2p/screen-1.jpg" width="840" height="1826" alt="Where2P showing San Diego. The map is around Banker's Hill and Golden Hill, and the list starts with San Diego airport terminal 2, 15 feet away, with all-gender and changing-table details. The search field reads Pike Place Market, Seattle.">
+                  <img src="img/projects/where2p/screen-1.jpg" width="270" height="587" alt="Where2P showing San Diego. The map is around Banker's Hill and Golden Hill, and the list starts with San Diego airport terminal 2, 15 feet away, with all-gender and changing-table details. The search field reads Pike Place Market, Seattle.">
                 </span>
               </span>
               <span class="device-name">San Diego</span>
@@ -151,7 +160,7 @@
             <button type="button" class="device" aria-pressed="false" data-caption="Seattle results near Pike Place Market. Urara on Stewart Street is 91 feet away and marked all-gender. The map shows Belltown and Westlake.">
               <span class="device-shell">
                 <span class="device-screen">
-                  <img src="img/projects/where2p/screen-2.jpg" width="840" height="1826" alt="Where2P in Seattle. Urara on Stewart Street is 91 feet away and marked all-gender. The map shows Belltown and Westlake.">
+                  <img src="img/projects/where2p/screen-2.jpg" width="270" height="587" alt="Where2P in Seattle. Urara on Stewart Street is 91 feet away and marked all-gender. The map shows Belltown and Westlake.">
                 </span>
               </span>
               <span class="device-name">Seattle</span>
@@ -159,7 +168,7 @@
             <button type="button" class="device" aria-pressed="false" data-caption="New York results. Juniors on Broadway is 333 feet away, and O'Lunney's Times Square Pub is listed below it. The map is Midtown Manhattan. The search field still reads Pike Place Market, Seattle.">
               <span class="device-shell">
                 <span class="device-screen">
-                  <img src="img/projects/where2p/screen-3.jpg" width="840" height="1826" alt="Where2P in New York. Juniors on Broadway is 333 feet away, and O'Lunney's Times Square Pub is listed below it. The map is Midtown Manhattan.">
+                  <img src="img/projects/where2p/screen-3.jpg" width="270" height="587" alt="Where2P in New York. Juniors on Broadway is 333 feet away, and O'Lunney's Times Square Pub is listed below it. The map is Midtown Manhattan.">
                 </span>
               </span>
               <span class="device-name">New York</span>
@@ -289,20 +298,6 @@
             </ul>
           </article>
 
-          <article class="role">
-            <header class="role-head">
-              <div>
-                <h3>Public Relations Intern</h3>
-                <p class="org">JJ Entertainment</p>
-              </div>
-              <p class="when"><time datetime="2016-02">Feb 2016</time> – <time datetime="2016-06">Jun 2016</time><span>West Hollywood, California</span></p>
-            </header>
-            <ul>
-              <li>Researched and updated media contact lists, and ran campaigns advertising company services to independent musicians.</li>
-              <li>Helped manage the company blog on WordPress and social accounts, and assisted with press releases and media submissions.</li>
-              <li>Developed relationships with clients, prospects, and partners, and attended publicity events.</li>
-            </ul>
-          </article>
         </div>
       </div>
     </section>
@@ -479,6 +474,6 @@
       </nav>
     </div>
   </footer>
-  <script src="js/site.js"></script>
+  <script src="js/site.js?v=20261219"></script>
 </body>
 </html>
